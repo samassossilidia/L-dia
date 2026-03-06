@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6ff;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background: #4a6ee0;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Formulário de Cadastro</h2>
+
+        <form>
+
+            <label>Nome</label>
+            <input type="text">
+
+            <label>Email</label>
+            <input type="email">
+
+            <label>Senha</label>
+            <input type="password">
+
+            <label>Data de nascimento</label>
+            <input type="date">
+
+            <label>Sexo</label>
+
+            <select>
+                <option>Masculino</option>
+                <option>Feminino</option>
+            </select>
+
+            <label>Mensagem</label>
+            <textarea></textarea>
+
+            <button>Enviar</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

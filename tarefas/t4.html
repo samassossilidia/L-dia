@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Conteúdos Avançados de CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2ff;
+            margin: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .titulo {
+            font-size: 24px;
+            text-align: center;
+            color: #1a2a44;
+            margin-bottom: 15px;
+        }
+
+        .divisao {
+            background: #e4ecff;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 6px solid #4a6ee0;
+            border-radius: 5px;
+        }
+
+        p {
+            color: #333;
+            font-size: 17px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* Estilização de lista */
+        ul {
+            background: #dfe6ff;
+            padding: 10px;
+        }
+
+        li {
+            color: #222;
+        }
+
+        /* Estilização de tabela */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #444;
+            padding: 8px;
+            text-align: center;
+        }
+
+        /* Pseudo-classe */
+        li:hover {
+            color: blue;
+        }
+
+        /* Flexbox */
+        .flex-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .caixa {
+            background: #6c8cff;
+            color: white;
+            padding: 10px;
+            flex: 1;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="titulo">Conceitos de CSS</div>
+
+        <div class="divisao">
+            <p>
+                a) A estilização de listas e tabelas em CSS permite modificar a aparência
+                dos elementos de informação organizados. Nas listas podemos alterar
+                marcadores, cores e espaçamentos. Nas tabelas podemos definir bordas,
+                cores de fundo e alinhamento do conteúdo para melhorar a apresentação
+                dos dados.
+            </p>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <table>
+                <tr>
+                    <th>Linguagem</th>
+                    <th>Função</th>
+                </tr>
+
+                <tr>
+                    <td>HTML</td>
+                    <td>Estrutura</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Estilo</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <div class="divisao">
+            <p>
+                b) As pseudo-classes são palavras-chave adicionadas aos seletores para
+                definir um estado especial de um elemento. Um exemplo comum é a pseudo-
+                classe hover, que aplica um estilo quando o usuário passa o mouse
+                sobre o elemento.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                c) O Flexbox é um modelo de layout do CSS que facilita a organização e
+                alinhamento dos elementos dentro de um container. Ele permite distribuir
+                espaço entre os elementos e ajustar o layout de forma mais flexível.
+            </p>
+
+            <div class="flex-container">
+                <div class="caixa">1</div>
+                <div class="caixa">2</div>
+                <div class="caixa">3</div>
+            </div>
+
+        </div>
+
+        <div class="divisao">
+            <p>
+                d) Um layout simples de página web é a forma de organizar visualmente os
+                elementos da página, como cabeçalho, conteúdo principal e rodapé. O CSS
+                é utilizado para posicionar e estilizar esses elementos, tornando a
+                página mais organizada e agradável para o usuário.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

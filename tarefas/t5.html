@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Exercícios de CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            margin: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .titulo {
+            text-align: center;
+            font-size: 28px;
+            color: #1a2a44;
+            margin-bottom: 20px;
+        }
+
+        .divisao {
+            background: #e4ecff;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 6px solid #4a6ee0;
+            border-radius: 6px;
+        }
+
+        p {
+            font-size: 17px;
+            color: #333;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* lista */
+        ul {
+            margin-top: 10px;
+        }
+
+        li:hover {
+            color: blue;
+        }
+
+        /* tabela */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: center;
+        }
+
+        /* flexbox */
+        .flex {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .caixa {
+            background: #6c8cff;
+            color: white;
+            padding: 10px;
+            flex: 1;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="titulo">Conteúdos de HTML e CSS</div>
+
+        <div class="divisao">
+            <p>
+                a) Introdução ao CSS e sua importância no desenvolvimento. O CSS é uma
+                linguagem utilizada para estilizar páginas web. Ele permite controlar
+                cores, fontes, espaçamentos e layouts, tornando as páginas mais bonitas
+                e organizadas.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                b) Tipos de folhas de estilo. Existem três tipos principais de CSS:
+                inline, interno e externo. O CSS inline é aplicado diretamente na tag
+                HTML, o CSS interno é definido dentro da tag style e o CSS externo é
+                criado em um arquivo separado com extensão .css.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                c) Sintaxe do CSS. A sintaxe do CSS é formada por um seletor e um bloco
+                de declarações. O seletor indica qual elemento será estilizado e dentro
+                das chaves colocamos propriedades e valores que definem a aparência do
+                elemento.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                d) Seletores CSS. Os seletores são usados para escolher quais elementos
+                HTML receberão estilização. Exemplos incluem seletores de elemento,
+                classe e id.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                e) Estilização de texto. Com CSS podemos alterar a cor do texto,
+                tamanho da fonte, alinhamento e espaçamento entre linhas.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                f) Fundos e bordas. As propriedades de fundo permitem definir cores ou
+                imagens para o fundo dos elementos. Já as bordas servem para delimitar
+                e destacar áreas da página.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                g) Modelo de caixa (Box Model). O Box Model descreve como os elementos
+                são organizados em caixas compostas por conteúdo, padding, borda e
+                margem.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                h) Display e visibilidade. A propriedade display controla como os
+                elementos aparecem na página, enquanto visibility controla se eles
+                estão visíveis ou ocultos.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                i) Estilização de listas e tabelas. O CSS permite alterar marcadores,
+                cores e espaçamentos das listas, além de personalizar tabelas com
+                bordas e alinhamentos.
+            </p>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <table>
+                <tr>
+                    <th>Linguagem</th>
+                    <th>Função</th>
+                </tr>
+
+                <tr>
+                    <td>HTML</td>
+                    <td>Estrutura</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Estilo</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <div class="divisao">
+            <p>
+                j) Pseudo-classes básicas. As pseudo-classes são usadas para aplicar
+                estilos em estados especiais dos elementos, como quando o usuário passa
+                o mouse sobre eles.
+            </p>
+        </div>
+
+        <div class="divisao">
+            <p>
+                k) Introdução ao Flexbox. O Flexbox é um modelo de layout do CSS que
+                permite organizar e alinhar elementos de forma flexível dentro de um
+                container.
+            </p>
+
+            <div class="flex">
+                <div class="caixa">1</div>
+                <div class="caixa">2</div>
+                <div class="caixa">3</div>
+            </div>
+
+        </div>
+
+        <div class="divisao">
+            <p>
+                l) Layout simples de página web. O layout de uma página web é a forma
+                como os elementos são organizados visualmente, como cabeçalho,
+                conteúdo e rodapé, para tornar o site mais estruturado e agradável.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

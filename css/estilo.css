@@ -1,0 +1,98 @@
+
+        /* Fundo com imagem */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://picsum.photos/1200/800') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+        }
+
+        /* Cabeçalho com nome do site */
+        header {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0;
+            color: #fff;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Menu horizontal de trimestres */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px 0;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 20px;
+            padding: 8px 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #4a6ee0;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Container das tarefas */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.9);
+            color: #1a2a44;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+
+        /* Links das tarefas em linha horizontal */
+        .container .tarefas {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .container .tarefas a {
+            flex: 1;
+            min-width: 120px;
+            text-decoration: none;
+            color: #1a2a44;
+            font-size: 20px;
+            padding: 12px;
+            background: #dce8ff;
+            border-radius: 10px;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .container .tarefas a:hover {
+            background: #4a6ee0;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .container .tarefas {
+                flex-direction: column;
+            }
+        }
